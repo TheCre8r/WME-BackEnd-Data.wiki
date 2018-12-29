@@ -24,7 +24,7 @@ There are two ways to view ad pins in WME: Select a place in WME or Press the "S
 The ad pins appear in one of four colors.
 * White is the most common and denotes that the ad pin is correctly connected to the Waze venue. It will appear at the venue's entry/exit point. This is the best case situation.
 * Red is the next most common. Red means there is a high error probability.  The ad pin should be reviewed. It is not linked to a Waze venue and may be or may not be in the correct location.
-* Grey is uncommon. A grey ad pin signifies that the ad is linked to a Waze venue but *not* the location you selected. This can appear when there are two different places adjacent to each other with the same name (ie. two Mobil gas stations on opposite corners). To verify that the ad is linked to the other location, click on the other venue and the ad pin will turn white.
+* Grey is uncommon. A grey ad pin signifies that the ad is linked to a Waze venue but *not* the location you selected. This can appear when there are two different places adjacent to each other with the same name (i.e. two Mobil gas stations on opposite corners). To verify that the ad is linked to the other location, click on the other venue and the ad pin will turn white.
 * Blue is uncommon. This ad pin is linked to a Google search result. These will usually occur when an ad pin has been created outside of your current WME view.
 
 ### Gas Prices
