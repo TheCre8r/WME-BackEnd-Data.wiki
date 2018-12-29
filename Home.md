@@ -17,6 +17,7 @@ These allow Waze to link to 3rd-party sources to allow extra features within the
 
 ### Advertisement Pins
 ![Advertisement Pins](https://github.com/TheCre8r/WME-BackEnd-Data/blob/master/images/adpin.png?raw=true)
+
 Advertisement Pins are may show in one of three colors.
 * White is the most common is directly connected to the Waze venue. It will show up at the venue's entry/exit point. This is the best case situation.
 * Red is the next most common. Red does not mean it is wrong, it just means you may want to have a second look at it. It is not linked to the Waze venue and may be or may not be in the wrong spot.
