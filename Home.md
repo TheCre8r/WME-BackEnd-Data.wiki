@@ -13,7 +13,7 @@ Such features are:
 
 ![External Providers](https://github.com/TheCre8r/WME-BackEnd-Data/blob/master/images/ep.png?raw=true)
 
-Waze links to 3rd-party sources to provide extra features within the Waze app. Some have custom icons, others do not. Please feel free to report an [issue](https://github.com/TheCre8r/WME-BackEnd-Data/issues/new) for any new external providers which need a custom icon.
+Waze links to 3rd-party sources to access and share additional information within the Waze app. Some have custom icons, others do not. Please feel free to report an [issue](https://github.com/TheCre8r/WME-BackEnd-Data/issues/new) for any new external providers which need a custom icon.
 
 ### Advertisement Pins
 ![Advertisement Pins](https://github.com/TheCre8r/WME-BackEnd-Data/blob/master/images/adpin.png?raw=true)
