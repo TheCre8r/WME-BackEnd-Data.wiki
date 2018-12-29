@@ -18,10 +18,10 @@ Waze links to 3rd-party sources to access and share additional information withi
 ### Advertisement Pins
 ![Advertisement Pins](https://github.com/TheCre8r/WME-BackEnd-Data/blob/master/images/adpin.png?raw=true)
 
-Advertisement Pins are shown in the Waze app but are not editable by users. More information about advertisements in the Waze app is available [here](https://www.waze.com/brands).
+Advertisement Pins are shown in the Waze app but are not editable by users. (More information about advertisements in the Waze app is available [here](https://www.waze.com/brands).)
 There are two ways to view ad pins in WME. One is by selecting a place in WME.  If there is a corresponding ad pin, it will pop up. The other is by pressing the "Search for Ads By Name" button in the WME BED settings tab.
 
-If there is an add associated with the venue, it will show in one of four colors.
+If there is an ad associated with the venue, it will show in one of four colors.
 * White is the most common and denotes that the ad pin is correctly connected to the Waze venue. It will appear at the venue's entry/exit point. This is the best case situation.
 * Red is the next most common. Red means there is a high error probability.  The ad pin should be reviewed. It is not linked to a Waze venue and may be or may not be in the correct location.
 * Grey is uncommon. This can appear when there are two different places adjacent to each other with the same name (ie. two Mobil gas stations on opposite corners) and the ad pin is closer to the one *without* the ad. (To verify, click on the other venue and the ad pin will turn white.)
