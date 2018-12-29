@@ -18,7 +18,7 @@ Waze links to 3rd-party sources to access and share additional information withi
 ### Advertisement Pins
 ![Advertisement Pins](https://github.com/TheCre8r/WME-BackEnd-Data/blob/master/images/adpin.png?raw=true)
 
-Advertisement Pins are .................... and will show in one of four colors.
+Advertisement Pins are .................... and show in one of four colors.
 * White is the most common and denotes that the ad pin is correctly connected to the Waze venue. It will appear at the venue's entry/exit point. This is the best case situation.
 * Red is the next most common. Red means there is a high error probability.  The ad pin should be reviewed. It is not linked to a Waze venue and may be or may not be in the correct location.
 * Grey is uncommon. This can appear when there are two different places adjacent to each other with the same name (ie. two Mobil gas stations on opposite corners) and the ad pin is closer to the one *without* the ad. (To verify, click on the other venue and the ad pin will turn white.)
@@ -27,4 +27,4 @@ Advertisement Pins are .................... and will show in one of four colors.
 ### Gas Prices
 ![Gas Prices](https://github.com/TheCre8r/WME-BackEnd-Data/blob/master/images/gas.png?raw=true)
 
-Gas stations will show gas prices. There will be "N/A" if the gas prices have never been updated.
+Click on the Gas prices............ will be shown. (There will be "N/A" if the gas prices have never been updated.
