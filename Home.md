@@ -7,7 +7,7 @@ Such features are:
 * [Advertisement Pins (Ad Pins)](#advertisement-pins)
 * [Gas Prices](#gas-prices)
 
-More features are planned.
+(Additional features to follow.)
 
 ### Hidden External Providers
 
