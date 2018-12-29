@@ -27,4 +27,4 @@ Advertisement Pins are .................... and will show in one of four colors.
 ### Gas Prices
 ![Gas Prices](https://github.com/TheCre8r/WME-BackEnd-Data/blob/master/images/gas.png?raw=true)
 
-Gas stations will show gas prices, if available.  They will show N/A if the gas prices have never been updated.
+Gas stations will show gas prices, if available.  There will be "N/A" if the gas prices have never been updated.
