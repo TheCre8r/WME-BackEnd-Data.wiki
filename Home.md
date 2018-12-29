@@ -13,7 +13,7 @@ Additional features are planned.
 
 ![External Providers](https://github.com/TheCre8r/WME-BackEnd-Data/blob/master/images/ep.png?raw=true)
 
-Waze links to 3rd-party sources to access and share additional information within the Waze app. Some have custom icons, others do not. Please feel free to report an [issue](https://github.com/TheCre8r/WME-BackEnd-Data/issues/new) for any new external provider which needs a custom icon. (Be sure to include a permalink [(PL)](https://wazeopedia.waze.com/wiki/USA/Map_Editor_Interface_and_Controls#Permalink) of the venue requiring an icon.)
+Waze links with 3rd-party sources to access and share additional information within the Waze app. Some have custom icons, others do not. Please feel free to report an [issue](https://github.com/TheCre8r/WME-BackEnd-Data/issues/new) for any new external provider which needs a custom icon. (Be sure to include a permalink [(PL)](https://wazeopedia.waze.com/wiki/USA/Map_Editor_Interface_and_Controls#Permalink) of the venue requiring an icon.)
 
 ### Advertisement Pins
 ![Advertisement Pins](https://github.com/TheCre8r/WME-BackEnd-Data/blob/master/images/adpin.png?raw=true)
