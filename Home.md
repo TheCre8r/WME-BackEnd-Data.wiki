@@ -9,7 +9,7 @@ More features are planned.
 
 ### Hidden External Providers
 
-These allow Waze to link to 3rd party sources to allow extra features within the Waze App.
+These allow Waze to link to 3rd-party sources to allow extra features within the Waze App.
 
 ### Advertisement Pins
 
