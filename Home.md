@@ -30,4 +30,4 @@ If there is an add associated to the venue, it will show in one of four colors.
 ### Gas Prices
 ![Gas Prices](https://github.com/TheCre8r/WME-BackEnd-Data/blob/master/images/gas.png?raw=true)
 
-To view gas prices, click on the venue and press on the Gas Price Tab (denoted by a gas pump icon). Gas prices will only be shown on Gas Stations. If the gas prices have never been updated, the price will not be available and will simply show "N/A".
+To view gas prices, click on the venue and press on the Gas Price Tab (denoted by a gas pump icon). Gas prices will only be shown on Gas Stations. If the gas prices have never been updated or marked unavailable by app user, the price will not be available and will simply show "N/A".
