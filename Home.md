@@ -22,7 +22,7 @@ Advertisement Pins are .................... and will show in one of four colors.
 * White is the most common and denotes that the ad pin is correctly connected to the Waze venue. It will appear at the venue's entry/exit point. This is the best case situation.
 * Red is the next most common. Red does not mean it is wrong, it means you may wish to review the ad pin.  It is not linked to the Waze venue and may be or may not be in the wrong location.
 * Grey will happen occasionally. This may appear when there are duplicate places in WME.
-* Blue is not very common. This ad pin is linked to a Google search result. These will usually occur when an ad pin has been created outside of your scope within WME.
+* Blue is not very common. This ad pin is linked to a Google search result. These will usually occur when an ad pin has been created outside of your current WME view.
 
 ### Gas Prices
 ![Gas Prices](https://github.com/TheCre8r/WME-BackEnd-Data/blob/master/images/gas.png?raw=true)
