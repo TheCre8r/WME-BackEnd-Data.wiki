@@ -118,4 +118,4 @@ Places that are linked with Waze will automatically appear this way without taki
 
 ## Thanks
 
-I would personally like to thank Joyriding, mapomatic, justins83, jm6087, abelter, santyg2001, n4dog, subs5, DCLemur, xanderb, dBsooner, Larryhayes, hiroaki27609, steelpanz, and willdanneriv. Without them, I this would have never happened. Many hours of teaching, learning, testing, documenting, and hair pulling to get this thing to where it is. Finally thank you using this script. If you see have any problems, you know how to get a hold of me.
+I would personally like to thank Joyriding, mapomatic, justins83, jm6087, abelter, santyg2001, n4dog, subs5, DCLemur, xanderb, dBsooner, Larryhayes, hiroaki27609, steelpanz, and willdanneriv. Without them, this would have never happened. Many hours of teaching, learning, testing, documenting, and hair pulling to get this thing to where it is. Finally thank you for using this script. If you see have any problems, you know how to get a hold of me.
