@@ -92,6 +92,10 @@ Clicking on the ad pin for an advertisement not linked to a Waze place/venue wil
 
 Places that are linked with Waze will automatically appear this way without taking any additional action.
 
+## Shelters
+<img src="https://raw.githubusercontent.com/TheCre8r/WME-BackEnd-Data/master/images/shelter-pin.png?raw=true" width="70">
+
+Shelters are shown in the Waze app and are not editable by users. More details coming soon...
 
 ## Gas Prices
 
